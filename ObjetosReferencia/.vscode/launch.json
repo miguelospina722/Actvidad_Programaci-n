@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch VehicleDemo",
+            "request": "launch",
+            "mainClass": "co.edu.umanizales.VehicleDemo",
+            "projectName": "ObjetosReferencia",
+            "preLaunchTask": "run-curl-command"
+        },
+        {
+            "type": "java",
+            "name": "Launch Current File",
+            "request": "launch",
+            "mainClass": "${file}",
+            "projectName": "ObjetosReferencia"
+        }
+    ]
+}

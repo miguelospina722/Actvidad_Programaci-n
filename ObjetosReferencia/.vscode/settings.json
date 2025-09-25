@@ -1,0 +1,32 @@
+{
+    "java.project.sourcePaths": ["src/main/java"],
+    "java.project.outputPath": "target/classes",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.jdt.ls.vmargs": "-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx4G -Xms100m",
+    "java.completion.importOrder": [
+        "java",
+        "javax",
+        "com",
+        "co.edu.umanizales"
+    ],
+    "java.format.settings.url": ".vscode/java-format.xml",
+    "java.format.settings.profile": "GoogleStyle",
+    "java.format.enabled": true,
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": true,
+        "source.format": true
+    },
+    "java.saveActions.organizeImports": true,
+    "java.autobuild.enabled": true,
+    "java.import.gradle.wrapper.enabled": false,
+    "java.import.maven.enabled": true,
+    "maven.terminal.customEnv": [
+        {
+            "environmentVariable": "JAVA_HOME",
+            "value": "C:\\Program Files\\Java\\jdk-11"
+        }
+    ]
+}
