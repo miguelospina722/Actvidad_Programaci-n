@@ -1,2 +1,2 @@
-# Actvidad_Programaci-n
+# Actvidad_Programacion
 Actividad_Programacion_Miguel_Ospina
